@@ -2,11 +2,9 @@ generator client {
   provider = "prisma-client-js"
 }
 
-// SQLite for free local development.
-// For production deploy, switch provider to "postgresql" and point
-// DATABASE_URL at a free Neon/Supabase database — schema stays identical.
+// PostgreSQL (Neon free tier) for both dev and production.
 datasource db {
-  provider = "sqlite"
+  provider = "postgresql"
   url      = env("DATABASE_URL")
 }
 
